@@ -1,0 +1,13 @@
+<div className="task">
+              <div className="checkbox">
+                <BsCircleFill className='icon'/>
+                <p>
+                  {todo.task}
+                </p>
+              </div>
+              <div>
+                <span>
+                <BsFillTrashFill className='icon'/>
+                </span>
+              </div>
+            </div>
